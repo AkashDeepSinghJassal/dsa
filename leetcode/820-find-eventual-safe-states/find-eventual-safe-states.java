@@ -13,11 +13,8 @@ class Solution {
         // a node is safe if all it's connections is safe
         // check for adjacent connections
         for(int i = 0; i < graph[node].length; i++) {
-            boolean isSafe = bfs(graph, safes, visited, graph[node][i]);
-            if(!isSafe) {
-                safes[node] = false;
+            if(!bfs(graph, safes, visited, graph[node][i]))
                 return false;
-            }
         }
         // if true then set node as safe
         safes[node] = true;
