@@ -29,12 +29,12 @@ class Solution {
         boolean[] safes = new boolean[len];
         boolean[] visited = new boolean[len];
         List<Integer> list = new ArrayList<>();
-        for(int i = 0; i < len; i++) {
-            if(graph[i].length == 0) {
-                safes[i] = true;
-                visited[i] = true;
-            }
-        }
+        // for(int i = 0; i < len; i++) {
+        //     if(graph[i].length == 0) {
+        //         safes[i] = true;
+        //         visited[i] = true;
+        //     }
+        // }
 
         for(int i = 0; i < len; i++) {
                 boolean isSafe = bfs(graph, safes, visited, i);
