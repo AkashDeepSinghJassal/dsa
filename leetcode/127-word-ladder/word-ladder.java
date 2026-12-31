@@ -20,8 +20,8 @@ class Solution {
             }
             // build combinations
             for(int i = 0; i < b.length(); i++) {
+            char[] cArr = w.toCharArray();
                 for(char j = 'a'; j <= 'z'; j++) {
-                    char[] cArr = w.toCharArray();
                     cArr[i] = j;
                     String nw = new String(cArr);
                     if(wordSet.contains(nw)) {
