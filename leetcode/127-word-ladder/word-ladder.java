@@ -8,7 +8,7 @@ class Solution {
         // init queue
         // array of distance of sequence 
         HashMap<String, Integer> dist = new HashMap<>();
-        Queue<String> queue = new LinkedList<>();
+        Queue<String> queue = new ArrayDeque<>();
         dist.put(b, 1);
         queue.add(b);
 
