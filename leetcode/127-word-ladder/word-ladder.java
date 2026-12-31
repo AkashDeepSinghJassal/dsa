@@ -15,6 +15,9 @@ class Solution {
         while(!queue.isEmpty()) {
             String w = queue.remove();
             int seqLen = dist.get(w);
+            if(w.equals(e)) {
+                return seqLen;
+            }
             // build combinations
             for(int i = 0; i < b.length(); i++) {
                 for(int j = 0; j <= 'z' - 'a'; j++) {
