@@ -20,9 +20,10 @@ class Solution {
             }
             // build combinations
             for(int i = 0; i < b.length(); i++) {
-                for(int j = 0; j <= 'z' - 'a'; j++) {
-                    char c = (char)((int)'a' + j);
-                    String nw = w.substring(0, i) + c + w.substring(i + 1);
+                for(char j = 'a'; j <= 'z'; j++) {
+                    char[] cArr = w.toCharArray();
+                    cArr[i] = j;
+                    String nw = new String(cArr);
                     if(wordSet.contains(nw)) {
                         // add to dist map
                         if(dist.containsKey(nw)) {
