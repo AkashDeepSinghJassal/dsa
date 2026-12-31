@@ -4,6 +4,9 @@ class Solution {
      */
     public int ladderLength(String b, String e, List<String> wordList) {
         Set<String> wordSet = new HashSet<>(wordList);
+        if(!wordSet.contains(e)) {
+            return 0;
+        }
         // apply bfs to visit all nodes 
         // init queue
         // array of distance of sequence 
